@@ -15,7 +15,6 @@ everything.
 | --- | --- |
 | [lab](https://github.com/ringosec/lab) | Registry scans, drift history and precision benches |
 | [security-research](https://github.com/ringosec/security-research) | Coordinated disclosures and the advisories we have contributed |
-| [foundation](https://github.com/ringosec/foundation) | Our values and strategy, in the open |
 | [ringosec](https://github.com/ringosec/ringosec) | The website and brand |
 
 [ringosec.com](https://ringosec.com)
